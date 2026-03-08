@@ -1,0 +1,20 @@
+accounts:
+  - name: "账号1"
+    token: "your-token-here"
+    user_id: "your-user-id-here"
+  # - name: "账号2"
+  #   token: "another-token"
+  #   user_id: "another-user-id"
+
+defaults:
+  model_id: "f24d50edc415401b871eba9d3611c14a"
+  speed: 1.0
+  volume: 0
+  temperature: 0.9
+  top_p: 0.9
+  format: "mp3"
+  backend: "s1"
+
+server:
+  host: "0.0.0.0"
+  port: 8000

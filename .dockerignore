@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+openclaw-skill
+docker-compose.yml
+Dockerfile
+*.md

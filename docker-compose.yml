@@ -1,0 +1,9 @@
+services:
+  fish-tts-api:
+    build: .
+    container_name: fish-tts-api
+    restart: unless-stopped
+    ports:
+      - "8900:8000"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
